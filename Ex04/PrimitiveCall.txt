@@ -1,0 +1,1 @@
+privateを宣言しているのでx,yはprivateのclassでだけ変更される。
